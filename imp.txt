@@ -1,0 +1,117 @@
+questions = [
+    {
+        "id": 1,
+        "title": "Hello, World!",
+        "input": "",
+        "expected_output": "Hello, World!\n"
+    },
+    {
+        "id": 2,
+        "title": "Simple Addition take a=5 and b=3 o/p should be 8",
+        "input": "5 3\n",
+        "expected_output": "8\n"
+    },
+    {
+        "id": 3,
+        "title": "Swap Two Numbers take a=10 and b=20 expected a=20 b=10",
+        "input": "10 20\n",
+        "expected_output": "20 10\n"
+    },
+    {
+        "id": 4,
+        "title": "Check Even or Odd take 15 and print Odd",
+        "input": "15\n",
+        "expected_output": "Odd\n"
+    },
+    {
+        "id": 5,
+        "title": "Find the Largest Number take 8 12 5 expected 12",
+        "input": "8 12 5\n",
+        "expected_output": "12\n"
+    },
+    {
+        "id": 6,
+        "title": "Factorial of a Number take 5 and expected 120",
+        "input": "5\n",
+        "expected_output": "120\n"
+    },
+    {
+        "id": 7,
+        "title": "Sum of Natural Numbers take length of 4 expected 10",
+        "input": "4\n",
+        "expected_output": "10\n"
+    },
+    {
+        "id": 8,
+        "title": "Check Prime Number take 29 expected Prime",
+        "input": "29\n",
+        "expected_output": "Prime\n"
+    },
+    {
+        "id": 9,
+        "title": "Count Number of Digits take 12345 and expected 5",
+        "input": "12345\n",
+        "expected_output": "5\n"
+    },
+    {
+        "id": 10,
+        "title": "Reverse a Number take 1234 expected 4321",
+        "input": "1234\n",
+        "expected_output": "4321\n"
+    },
+    {
+        "id": 11,
+        "title": "Find GCD of Two Numbers take 48 18 expected 6",
+        "input": "48 18\n",
+        "expected_output": "6\n"
+    },
+    {
+        "id": 12,
+        "title": "Fibonacci Series up to N take 5 size and expected 0 1 1 2 3",
+        "input": "5\n",
+        "expected_output": "0 1 1 2 3\n"
+    },
+    {
+        "id": 13,
+        "title": "Check Palindrome take 12321 expected Palindrome",
+        "input": "12321\n",
+        "expected_output": "Palindrome\n"
+    },
+    {
+        "id": 14,
+        "title": "Count Vowels in a String take hello world expected 3",
+        "input": "hello world\n",
+        "expected_output": "3\n"
+    },
+    {
+        "id": 15,
+        "title": "Find the Sum of an Array take 4 5 6 7 expected 22",
+        "input": "4 5 6 7\n",
+        "expected_output": "22\n"
+    },
+    {
+        "id": 16,
+        "title": "Convert Celsius to Fahrenheit take 25 expected 77",
+        "input": "25\n",
+        "expected_output": "77\n"
+    },
+    {
+        "id": 17,
+        "title": "Find the Smallest Number take 34 12 45 7 expected 7",
+        "input": "34 12 45 7\n",
+        "expected_output": "7\n"
+    },
+    {
+        "id": 18,
+        "title": "Count Occurrences of a Character take programming expected 2",
+        "input": "programming r\n",
+        "expected_output": "2\n"
+    },
+    {
+        "id": 19,
+        "title": "Check Armstrong Number take 153 expected Armstrong",
+        "input": "153\n",
+        "expected_output": "Armstrong\n"
+    },
+    # Add more questions here as needed...
+]
